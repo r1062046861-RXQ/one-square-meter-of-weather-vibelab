@@ -1,12 +1,23 @@
-MIT License
+Dual License & Intellectual Property Notice
+《一平方米的天气》（One Square Meter of Weather）开源与版权声明
 
-Copyright (c) 2026 Ren Xuanqi & Wang Yi (一平方米的天气 / One Square Meter of Weather Team)
+Copyright (c) 2026 Ren Xuanqi & Wang Yi (任玄奇、王熠)
+
+================================================================================
+1. CODE, BUILD CONFIGURATION & DOCUMENTATION — MIT LICENSE
+   代码、构建配置与文档部分（MIT 许可协议）
+================================================================================
+
+The MIT License below applies STRICTLY AND EXCLUSIVELY to:
+- Build configuration scripts and Gradle files (*.gradle, *.properties, *.xml, *.json)
+- Custom Java/C# source code and custom URP shader source code authored by the team
+- Repository README and technical documentation text (*.md)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
+of the above-defined code and build configuration files (the "Software"), to
+deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
@@ -19,3 +30,34 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+================================================================================
+2. ART, SPATIAL DESIGN, LIGHTING, 3D MODELS, MATERIALS, AUDIO & RUNTIME ASSETS
+   — ALL RIGHTS RESERVED（原创美术、空间设计、打光、角色建筑、材质、音视频与运行期资产——保留所有权利）
+================================================================================
+
+ALL RIGHTS RESERVED.
+
+The MIT License above DOES NOT APPLY to any artistic, visual, spatial, or audio
+assets, nor to any compiled/serialized runtime asset data in this repository,
+including but not limited to:
+- Spatial and miniature stage layout, architectural compositions, lighting & color
+  grading design, camera/story choreography, and original story/dialogue scripts;
+- All 3D models, character/puppet designs, architectural assets, props, materials,
+  textures, icons, posters, and screenshots (including docs/media/**,
+  launcher/src/main/res/**, *.png, *.jpg);
+- All voiceovers, original music, and sound effects;
+- All serialized/compiled Unity runtime asset bundles and binary data under
+  unityLibrary/src/main/assets/bin/Data/** (including *.assets*, *.split*,
+  *.resource, level*, globalgamemanagers*, etc.) and precompiled binaries.
+
+Without prior written permission from the copyright holders (Ren Xuanqi & Wang Yi,
+contact: 1062046861@qq.com), no person or entity may extract, reverse-engineer
+for asset reuse, copy, modify, redistribute, sell, use for AI model training, or
+create derivative works (commercial or non-commercial) from any of the above
+assets.
+
+Sole platform exception: PICO / ByteDance (VibeLab & PICO Space Program 2026) is
+granted permission solely to cloud-build, test, review, and distribute the
+official unmodified application build submitted by the authors on VibeLab in
+accordance with the official competition and platform rules.

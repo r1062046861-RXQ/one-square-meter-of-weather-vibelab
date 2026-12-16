@@ -40,4 +40,4 @@ java -Xmx4096m -cp <Unity-Gradle>/lib/gradle-launcher-8.13.jar org.gradle.launch
 
 - **团队成员**：任玄奇、王熠（高校学生团队）｜**联系邮箱**：`1062046861@qq.com`
 - **AI 工具链**：Antigravity / AI Coding Agent 协同 Unity 6 URP 架构与 Shader 开发；**Tripo 3D** 共创纸偶与绘本动物雕塑；本地 **Qwen3-TTS** 声纹锁定演播 51 句配音；**Google Flow** 创作原创剧场配乐；`@picoxr/pico-cli` 辅助 PICO OS 6 适配与发布。
-- **开源许可**：本仓库配置与脚本采用 [MIT License](LICENSE)，原创美术与音视频资产保留署名与非商业使用权（CC BY-NC-SA 4.0）。
+- **开源与版权声明**：本仓库仅构建配置与代码脚本采用 [MIT License](LICENSE)；作品全部**原创空间布局、打光与调色设计、角色与建筑 3D 模型、材质贴图、图标海报、配音配乐、剧情文本及运行期二进制资产（`unityLibrary/src/main/assets/bin/Data/**` 等）均保留所有权利（All Rights Reserved）**，不适用 MIT 协议，未经作者书面许可严禁逆向提取、复用、二次分发、用于模型训练或任何商业/非商业衍生用途（仅授权 PICO VibeLab 官方平台用于本作品云端构建、审核与上架分发）。详见 [LICENSE](LICENSE)。
