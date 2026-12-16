@@ -1,0 +1,56 @@
+app:
+  id: "7718784039158792232"
+  name: 一平方米的天气
+  slogan: 俯身进入手绘剪纸微缩雨夜剧场，亲手摇幕拨云，陪伴两只纸偶撑起一平方米晴天。
+  description: |-
+    【PICO Space Program 参赛作品】
+
+    《一平方米的天气》（One Square Meter of Weather）是一款由高校学生团队（任玄奇、王熠）原创打造的手绘水粉剪纸定格微缩 VR 互动叙事剧场。
+
+    小镇的雨是悬丝串起的微缩玻璃珠，云是吊杆垂下的剪纸；我们借不来整片天空的晴朗，但一把内里画着太阳的鹅黄油纸伞，能撑起属于彼此的一平方米晴天。
+
+    在漂浮于普鲁士蓝星夜的胡桃木八音盒舞台前，你将化身“云端执灯人”，以 1:1 双手伸入由 13 栋纸艺建筑、6 段石阶、拱桥与午夜钟楼组成的微缩雨镇，陪伴水獭伞匠“小满”与垂耳兔旅人“小夏”，走过一场关于执念、误会、放手与重逢的雨夜故事。
+
+    核心体验亮点：
+    - 实体八音盒机关：坐姿可达的前缘台配备高阻力古铜手摇轮与三根弹簧彩绳（百叶 / 唤雨 / 敲钟），亲手摇转 1.25 圈拉开丝绒红幕开演。
+    - 1:1 物理双手交互：支持手柄五指独立曲率与裸手交互，按扳机按需触发单食指金线射线；可拉伸天顶橡皮筋悬丝雨云/纸飞机/千纸鹤、拉动百叶麻绳、旋转钟楼机械表盘拨至零点撞钟。
+    - 序幕 + 8 幕全配音对话：全剧约 6-8 分钟，建筑逐层弹跳展演；配备 51 句本地 Qwen3-TTS 真人级演播配音、回调级同步对话气泡与防逃跑可抓拖字幕板。
+    - 双尺度切换与 5 项沙盒玩法：一键切换微缩桌台与沉浸大舞台，配防晕黑边移动与一键高度校准；内置「星空八音盒」「纸飞机穿风铃环」「抓云浇花」「挥掌风车接力」「寻猫逗趣」5 个纸艺小游戏，支持剧终一键重演。
+
+    操作速查：
+    - 开幕/互动：握持（Grip/Trigger）摇转右前古铜转盘开演；近手直抓或轻按扳机射线互动。
+    - 移动与视角：左摇杆平滑移动｜右摇杆转向与调高｜按下摇杆一键校准高度。
+    - 快捷功能：A/X 切换微缩/大舞台尺度｜B/Y 打开剧场菜单（重演剧情、选小游戏、独立调节音乐/配音音量）。
+  tags:
+    - vibelab_server_vibe_app_tag_casual_puzzle
+  category: game
+  icon: uri:tos-cn-i-1f2op84boi/9f59a25f-421b-4265-942e-4a9bffbbf583.jpg
+  landscape: uri:tos-cn-i-1f2op84boi/a6603026-f4e9-49d3-b0d4-b5c168fc34e7.jpg
+  detail_images:
+    - uri:tos-cn-i-1f2op84boi/973e7795-1e63-49cd-8dc7-8cb2d343a354.jpg
+    - uri:tos-cn-i-1f2op84boi/52c2e367-27ea-406e-96a6-6ce9fce35d7d.jpg
+    - uri:tos-cn-i-1f2op84boi/951d224a-45ac-492d-9689-915cde047a79.jpg
+    - uri:tos-cn-i-1f2op84boi/2c6c3270-62e8-493b-b851-4b480e32513f.jpg
+    - uri:tos-cn-i-1f2op84boi/da7b3d1a-98e0-401a-94fa-41e2967bb38c.jpg
+    - uri:tos-cn-i-1f2op84boi/14635890-774b-44b2-b5ac-c1bd596e0ea4.jpg
+    - uri:tos-cn-i-1f2op84boi/531f698b-a902-498e-9df2-d6f21add6921.jpg
+  videos: []
+version:
+  name: V1.0.3
+  notes: 视觉光影与材质专项升级：1）针对 PICO OS 6 URP LDR 管线定制烘焙 32×32×32 暖灯水粉通透 3D LUT（LUT_LDR_ACES_Parity_32），根治 V1.0.2 浓黄偏色与阴影发闷，平衡通透月夜暗部（纯黑 0.00%）与蜜糖暖调剧场氛围；2）重新布设主角雨伞中心补光并校准双主角（小满、小夏）材质糙度与基色，根治近景面部高光过曝（平顶过曝率由 14.6%/44.3% 降至 1.0%）；3）同步更新剧场菜单至 v1.0.3，已在官方 PICO OS 6.3.1 模拟器实测验证零异常。
+  review_notes: |-
+    1. 测试条件：纯离线单机沉浸式 VR 作品，无需账号与联网，推荐坐姿或站姿原地体验（支持双手柄，兼容 OpenXR 裸手）。进入应用后先展示海报与纯图形手柄指南，确认后进入红幕闭合序幕态，伸手握持并顺势摇转舞台右前缘古铜手摇转盘约 1.25 圈即可拉开红幕开演；也可按 B/Y 键打开悬浮菜单一键开演、重演或体验 5 个小游戏。
+    2. 30 分钟连续稳定性验证：单轮主线互动约 6-8 分钟，通关后可通过 B/Y 菜单一键重演《今夜的一封信》或持续游玩 5 项纸艺沙盒小游戏，无状态残留与内存泄漏。
+    3. 开源与 AI 创作说明：本团队为高校学生团队（任玄奇、王熠），本项目已公开开源。角色与动物雕塑结合团队设定与 Tripo 3D 共创，全剧 51 句配音由本地 Qwen3-TTS 演播生成，配乐由 Google Flow 原创生成；本仓库（https://github.com/r1062046861-RXQ/one-square-meter-of-weather-vibelab）为适配 VibeLab 云打包的 Unity 6 导出 Android Gradle 工程（预编译 arm64-v8a libil2cpp.so），完整 Unity 6 开源核心脚本与 10 组定制 URP Shader 同步公开于 https://github.com/r1062046861-RXQ/one-square-meter-of-weather-unity 供开发者二次开发。
+    4. 参赛声明：本作品系 PICO Space Program 2026「沉浸内容创作」赛道原创参赛作品（已完成官网报名）。
+build:
+  repo_url: https://github.com/r1062046861-RXQ/one-square-meter-of-weather-vibelab
+  repo_visibility: public
+  tech_stack: unity
+  ai_tool: Antigravity CLI
+  ai_model: Gemini
+  features:
+    - hand_tracking
+    - controller_support
+  teammates:
+    - 王熠
