@@ -21,10 +21,10 @@ android {
 
     defaultConfig {
         applicationId "com.weathertown.vr.urp"
-        versionName "1.0.2"
+        versionName "1.0.3"
         minSdk 29
         targetSdk 35
-        versionCode 102
+        versionCode 103
 
         ndk {
             abiFilters "arm64-v8a"
